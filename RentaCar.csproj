@@ -1,0 +1,132 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{9667A03E-DDA4-4E52-9782-031906E8A37D}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>RentaCar</RootNamespace>
+    <AssemblyName>RentaCar</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+    <Deterministic>true</Deterministic>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="frmLogin.cs" />
+    <Compile Include="frmLogin.Designer.cs">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmLogin.resx">
+      <DependentUpon>frmLogin.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="frmMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMenu.Designer.cs">
+      <DependentUpon>frmMenu.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmMenu.resx">
+      <DependentUpon>frmMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="frmMantCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMantCliente.Designer.cs">
+      <DependentUpon>frmMantCliente.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmMantCliente.resx">
+      <DependentUpon>frmMantCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="frmListaCliente.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmListaCliente.Designer.cs">
+      <DependentUpon>frmListaCliente.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmListaCliente.resx">
+      <DependentUpon>frmListaCliente.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="frmMantVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMantVehiculo.Designer.cs">
+      <DependentUpon>frmMantVehiculo.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmMantVehiculo.resx">
+      <DependentUpon>frmMantVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="frmListaVehiculo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmListaVehiculo.Designer.cs">
+      <DependentUpon>frmListaVehiculo.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmListaVehiculo.resx">
+      <DependentUpon>frmListaVehiculo.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="frmMantContrato.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMantContrato.Designer.cs">
+      <DependentUpon>frmMantContrato.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmMantContrato.resx">
+      <DependentUpon>frmMantContrato.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="frmMantUsuario.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmMantUsuario.Designer.cs">
+      <DependentUpon>frmMantUsuario.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="frmMantUsuario.resx">
+      <DependentUpon>frmMantUsuario.cs</DependentUpon>
+    </EmbeddedResource>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="myLibreria2026\myLibreria2026.csproj">
+      <Project>{40B86EE0-75E1-414B-BC5E-4AD8806D0D15}</Project>
+      <Name>myLibreria2026</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
